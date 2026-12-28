@@ -1,6 +1,6 @@
 # Azartni sajty: hosts
-# Onovleno: 2026-12-27
-# Domeniv: 59633
+# Onovleno: 2026-12-28
+# Domeniv: 59661
 
 0.0.0.0 00003421.com
 0.0.0.0 007.casino
@@ -7342,6 +7342,7 @@
 0.0.0.0 777casinovulkan.uno
 0.0.0.0 777casinovulkan.xyz
 0.0.0.0 777slotor.com.ua
+0.0.0.0 777slotscity.com
 0.0.0.0 777ua.com.ua
 0.0.0.0 777vulkancasino.org
 0.0.0.0 777win-casino.com
@@ -8534,6 +8535,7 @@
 0.0.0.0 beton-casino-ua.com
 0.0.0.0 beton-casino.biz.ua
 0.0.0.0 beton-casino.dn.ua
+0.0.0.0 beton-casino.fr
 0.0.0.0 beton-casino.mk.ua
 0.0.0.0 beton-casino.org.ua
 0.0.0.0 beton-casino.space
@@ -8558,6 +8560,7 @@
 0.0.0.0 betoncasino.mk.ua
 0.0.0.0 betoncasino.pl
 0.0.0.0 betoncasino.sm.ua
+0.0.0.0 betoncasino.xyz
 0.0.0.0 betoncasino1.com
 0.0.0.0 betoncasino1.net
 0.0.0.0 betoncasino24.com.ua
@@ -10187,6 +10190,7 @@
 0.0.0.0 club-casino-vulkan.lol
 0.0.0.0 club-vulkan-casino.beauty
 0.0.0.0 club-vulkan-casino.cam
+0.0.0.0 club-vulkan-casino.live
 0.0.0.0 cluballwin.com
 0.0.0.0 clubdeluxe.games
 0.0.0.0 clubelslots.com.ua
@@ -11738,6 +11742,7 @@
 0.0.0.0 favbet-casino-online.com
 0.0.0.0 favbet-casino-uk.com
 0.0.0.0 favbet-casino.com.pl
+0.0.0.0 favbet-casino.fr
 0.0.0.0 favbet-casino.org.ua
 0.0.0.0 favbet-casino.pl
 0.0.0.0 favbet-casino1.com
@@ -14561,6 +14566,7 @@
 0.0.0.0 gorilla-casino-sgn.top
 0.0.0.0 gorilla-casino-ua.co.ua
 0.0.0.0 gorilla-casino-zgm.top
+0.0.0.0 gorilla-casino.fr
 0.0.0.0 gorilla-casino.net
 0.0.0.0 gorilla-ua.co.ua
 0.0.0.0 gorilla.km.ua
@@ -18401,6 +18407,7 @@
 0.0.0.0 kavbet-guncel2025.com
 0.0.0.0 kavbet-gunceladresi.cam
 0.0.0.0 kavbet-gunceladresi.top
+0.0.0.0 kavbet-gunceladrestr.com
 0.0.0.0 kavbet-guncelgir.forum
 0.0.0.0 kavbet-guncelgiris.forum
 0.0.0.0 kavbet-guncelgiris1.icu
@@ -18426,6 +18433,7 @@
 0.0.0.0 kavbet-resmi.forum
 0.0.0.0 kavbet-resmiadresgir.icu
 0.0.0.0 kavbet-resmiadresi.cam
+0.0.0.0 kavbet-resmiadresi.com
 0.0.0.0 kavbet-resmibonus.vip
 0.0.0.0 kavbet-resmigiris.forum
 0.0.0.0 kavbet-resmigiriss.forum
@@ -19535,6 +19543,7 @@
 0.0.0.0 lvbet-br.com
 0.0.0.0 lvbet-casino.app
 0.0.0.0 lvbet-casino.com.pl
+0.0.0.0 lvbet-casino.fr
 0.0.0.0 lvbet-casino.pl
 0.0.0.0 lvbet-casino.sk
 0.0.0.0 lvbet-casinos.com
@@ -20587,6 +20596,7 @@
 0.0.0.0 njw4bov.life
 0.0.0.0 nkag.org.ua
 0.0.0.0 nkmwkkmb.com
+0.0.0.0 nl-vbet-casino.com
 0.0.0.0 nlulzzmb.com
 0.0.0.0 no-kyc-casinos.com.ua
 0.0.0.0 no-kyc-casinos.org.ua
@@ -26610,6 +26620,8 @@
 0.0.0.0 stawkibet-cz.com
 0.0.0.0 stawkibet-de.com
 0.0.0.0 stawkibet-germany.com
+0.0.0.0 stawkibet-obzor.net
+0.0.0.0 stawkibet-oglyad.com
 0.0.0.0 stawkibet-online.in.ua
 0.0.0.0 stawkibet-pl.bet
 0.0.0.0 stawkibet-pl.com
@@ -28605,6 +28617,7 @@
 0.0.0.0 vulkan-casino354.cyou
 0.0.0.0 vulkan-casino484.cfd
 0.0.0.0 vulkan-casino842.cfd
+0.0.0.0 vulkan-casino8982.top
 0.0.0.0 vulkan-casino929.cyou
 0.0.0.0 vulkan-casinoplay.com
 0.0.0.0 vulkan-casinorush.skin
@@ -28742,6 +28755,7 @@
 0.0.0.0 vulkancasinogreece.top
 0.0.0.0 vulkancasinohot.com
 0.0.0.0 vulkancasinohu.top
+0.0.0.0 vulkancasinohungary.top
 0.0.0.0 vulkancasinomexico.top
 0.0.0.0 vulkancasinomoney.ru
 0.0.0.0 vulkancasinonorway.top
@@ -36450,6 +36464,7 @@
 0.0.0.0 www.777casinovulkan.uno
 0.0.0.0 www.777casinovulkan.xyz
 0.0.0.0 www.777slotor.com.ua
+0.0.0.0 www.777slotscity.com
 0.0.0.0 www.777ua.com.ua
 0.0.0.0 www.777vulkancasino.org
 0.0.0.0 www.777win-casino.com
@@ -37673,6 +37688,7 @@
 0.0.0.0 www.beton-casino-ua.com
 0.0.0.0 www.beton-casino.biz.ua
 0.0.0.0 www.beton-casino.dn.ua
+0.0.0.0 www.beton-casino.fr
 0.0.0.0 www.beton-casino.mk.ua
 0.0.0.0 www.beton-casino.org.ua
 0.0.0.0 www.beton-casino.space
@@ -37697,6 +37713,7 @@
 0.0.0.0 www.betoncasino.mk.ua
 0.0.0.0 www.betoncasino.pl
 0.0.0.0 www.betoncasino.sm.ua
+0.0.0.0 www.betoncasino.xyz
 0.0.0.0 www.betoncasino1.com
 0.0.0.0 www.betoncasino1.net
 0.0.0.0 www.betoncasino24.com.ua
@@ -39357,6 +39374,7 @@
 0.0.0.0 www.club-casino-vulkan.lol
 0.0.0.0 www.club-vulkan-casino.beauty
 0.0.0.0 www.club-vulkan-casino.cam
+0.0.0.0 www.club-vulkan-casino.live
 0.0.0.0 www.cluballwin.com
 0.0.0.0 www.clubdeluxe.games
 0.0.0.0 www.clubelslots.com.ua
@@ -40931,6 +40949,7 @@
 0.0.0.0 www.favbet-casino-online.com
 0.0.0.0 www.favbet-casino-uk.com
 0.0.0.0 www.favbet-casino.com.pl
+0.0.0.0 www.favbet-casino.fr
 0.0.0.0 www.favbet-casino.org.ua
 0.0.0.0 www.favbet-casino.pl
 0.0.0.0 www.favbet-casino1.com
@@ -43766,6 +43785,7 @@
 0.0.0.0 www.gorilla-casino-sgn.top
 0.0.0.0 www.gorilla-casino-ua.co.ua
 0.0.0.0 www.gorilla-casino-zgm.top
+0.0.0.0 www.gorilla-casino.fr
 0.0.0.0 www.gorilla-casino.net
 0.0.0.0 www.gorilla-ua.co.ua
 0.0.0.0 www.gorilla.km.ua
@@ -47619,6 +47639,7 @@
 0.0.0.0 www.kavbet-guncel2025.com
 0.0.0.0 www.kavbet-gunceladresi.cam
 0.0.0.0 www.kavbet-gunceladresi.top
+0.0.0.0 www.kavbet-gunceladrestr.com
 0.0.0.0 www.kavbet-guncelgir.forum
 0.0.0.0 www.kavbet-guncelgiris.forum
 0.0.0.0 www.kavbet-guncelgiris1.icu
@@ -47644,6 +47665,7 @@
 0.0.0.0 www.kavbet-resmi.forum
 0.0.0.0 www.kavbet-resmiadresgir.icu
 0.0.0.0 www.kavbet-resmiadresi.cam
+0.0.0.0 www.kavbet-resmiadresi.com
 0.0.0.0 www.kavbet-resmibonus.vip
 0.0.0.0 www.kavbet-resmigiris.forum
 0.0.0.0 www.kavbet-resmigiriss.forum
@@ -48763,6 +48785,7 @@
 0.0.0.0 www.lvbet-br.com
 0.0.0.0 www.lvbet-casino.app
 0.0.0.0 www.lvbet-casino.com.pl
+0.0.0.0 www.lvbet-casino.fr
 0.0.0.0 www.lvbet-casino.pl
 0.0.0.0 www.lvbet-casino.sk
 0.0.0.0 www.lvbet-casinos.com
@@ -49831,6 +49854,7 @@
 0.0.0.0 www.njw4bov.life
 0.0.0.0 www.nkag.org.ua
 0.0.0.0 www.nkmwkkmb.com
+0.0.0.0 www.nl-vbet-casino.com
 0.0.0.0 www.nlulzzmb.com
 0.0.0.0 www.no-kyc-casinos.com.ua
 0.0.0.0 www.no-kyc-casinos.org.ua
@@ -55919,6 +55943,8 @@
 0.0.0.0 www.stawkibet-cz.com
 0.0.0.0 www.stawkibet-de.com
 0.0.0.0 www.stawkibet-germany.com
+0.0.0.0 www.stawkibet-obzor.net
+0.0.0.0 www.stawkibet-oglyad.com
 0.0.0.0 www.stawkibet-online.in.ua
 0.0.0.0 www.stawkibet-pl.bet
 0.0.0.0 www.stawkibet-pl.com
@@ -57935,6 +57961,7 @@
 0.0.0.0 www.vulkan-casino354.cyou
 0.0.0.0 www.vulkan-casino484.cfd
 0.0.0.0 www.vulkan-casino842.cfd
+0.0.0.0 www.vulkan-casino8982.top
 0.0.0.0 www.vulkan-casino929.cyou
 0.0.0.0 www.vulkan-casinoplay.com
 0.0.0.0 www.vulkan-casinorush.skin
@@ -58072,6 +58099,7 @@
 0.0.0.0 www.vulkancasinogreece.top
 0.0.0.0 www.vulkancasinohot.com
 0.0.0.0 www.vulkancasinohu.top
+0.0.0.0 www.vulkancasinohungary.top
 0.0.0.0 www.vulkancasinomexico.top
 0.0.0.0 www.vulkancasinomoney.ru
 0.0.0.0 www.vulkancasinonorway.top
