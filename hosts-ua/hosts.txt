@@ -1,6 +1,6 @@
 # Azartni sajty: hosts
-# Onovleno: 2026-12-28
-# Domeniv: 59661
+# Onovleno: 2026-12-29
+# Domeniv: 59659
 
 0.0.0.0 00003421.com
 0.0.0.0 007.casino
@@ -18378,6 +18378,7 @@
 0.0.0.0 kavbet-cdn.com
 0.0.0.0 kavbet-demo.cam
 0.0.0.0 kavbet-erisim.vip
+0.0.0.0 kavbet-erisimimiz-guncel.cam
 0.0.0.0 kavbet-erisimsitesi.icu
 0.0.0.0 kavbet-flowers.site
 0.0.0.0 kavbet-gir.forum
@@ -18436,6 +18437,7 @@
 0.0.0.0 kavbet-resmiadresi.com
 0.0.0.0 kavbet-resmibonus.vip
 0.0.0.0 kavbet-resmigiris.forum
+0.0.0.0 kavbet-resmigirisi.com
 0.0.0.0 kavbet-resmigiriss.forum
 0.0.0.0 kavbet-resmipro.vip
 0.0.0.0 kavbet-resmisayfa.forum
@@ -18640,7 +18642,6 @@
 0.0.0.0 lafuente-heliodoro.xyz
 0.0.0.0 lakibir.bid
 0.0.0.0 lakibir.love
-0.0.0.0 laluggbet188.com
 0.0.0.0 lamirada-edith.xyz
 0.0.0.0 lamontana-maura.xyz
 0.0.0.0 land-jet-argentina-sport.com
@@ -23926,7 +23927,6 @@
 0.0.0.0 parimatchh.com.br
 0.0.0.0 parimatchin-ua.com
 0.0.0.0 parimatchs123.com
-0.0.0.0 parimatchslots.com
 0.0.0.0 parimatchuae.net
 0.0.0.0 parimatchwin-fiqa.com
 0.0.0.0 parimatchwin-uk.com
@@ -28602,7 +28602,6 @@
 0.0.0.0 vulkan-casino.bet
 0.0.0.0 vulkan-casino.bond
 0.0.0.0 vulkan-casino.ch
-0.0.0.0 vulkan-casino.fun
 0.0.0.0 vulkan-casino.kiwi
 0.0.0.0 vulkan-casino.live
 0.0.0.0 vulkan-casino.ltd
@@ -47610,6 +47609,7 @@
 0.0.0.0 www.kavbet-cdn.com
 0.0.0.0 www.kavbet-demo.cam
 0.0.0.0 www.kavbet-erisim.vip
+0.0.0.0 www.kavbet-erisimimiz-guncel.cam
 0.0.0.0 www.kavbet-erisimsitesi.icu
 0.0.0.0 www.kavbet-flowers.site
 0.0.0.0 www.kavbet-gir.forum
@@ -47668,6 +47668,7 @@
 0.0.0.0 www.kavbet-resmiadresi.com
 0.0.0.0 www.kavbet-resmibonus.vip
 0.0.0.0 www.kavbet-resmigiris.forum
+0.0.0.0 www.kavbet-resmigirisi.com
 0.0.0.0 www.kavbet-resmigiriss.forum
 0.0.0.0 www.kavbet-resmipro.vip
 0.0.0.0 www.kavbet-resmisayfa.forum
@@ -47876,7 +47877,6 @@
 0.0.0.0 www.lafuente-heliodoro.xyz
 0.0.0.0 www.lakibir.bid
 0.0.0.0 www.lakibir.love
-0.0.0.0 www.laluggbet188.com
 0.0.0.0 www.lamirada-edith.xyz
 0.0.0.0 www.lamontana-maura.xyz
 0.0.0.0 www.land-jet-argentina-sport.com
@@ -53189,7 +53189,6 @@
 0.0.0.0 www.parimatchh.com.br
 0.0.0.0 www.parimatchin-ua.com
 0.0.0.0 www.parimatchs123.com
-0.0.0.0 www.parimatchslots.com
 0.0.0.0 www.parimatchuae.net
 0.0.0.0 www.parimatchwin-fiqa.com
 0.0.0.0 www.parimatchwin-uk.com
@@ -57946,7 +57945,6 @@
 0.0.0.0 www.vulkan-casino.bet
 0.0.0.0 www.vulkan-casino.bond
 0.0.0.0 www.vulkan-casino.ch
-0.0.0.0 www.vulkan-casino.fun
 0.0.0.0 www.vulkan-casino.kiwi
 0.0.0.0 www.vulkan-casino.live
 0.0.0.0 www.vulkan-casino.ltd
