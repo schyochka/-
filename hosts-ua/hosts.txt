@@ -1,6 +1,6 @@
 # Azartni sajty: hosts
-# Onovleno: 2026-12-30
-# Domeniv: 62765
+# Onovleno: 2026-12-31
+# Domeniv: 62771
 
 0.0.0.0 00003421.com
 0.0.0.0 007.casino
@@ -7571,6 +7571,7 @@
 0.0.0.0 7do8rm5.life
 0.0.0.0 7dono7l.life
 0.0.0.0 7f7m4xy.life
+0.0.0.0 7ggg-betbr.com
 0.0.0.0 7hc4sa9.life
 0.0.0.0 7hnmjs7.life
 0.0.0.0 7ib2gxf.life
@@ -7628,6 +7629,7 @@
 0.0.0.0 888sport.com
 0.0.0.0 888starz.bet
 0.0.0.0 888starz.com
+0.0.0.0 88vbet-1.vip
 0.0.0.0 88vbet-app.com
 0.0.0.0 88vbet-bangla.com
 0.0.0.0 88vbet-chinh-thuc.com
@@ -8761,6 +8763,7 @@
 0.0.0.0 bcvn2.com
 0.0.0.0 bd-parimatch-casino.com
 0.0.0.0 bd-slotscity.com
+0.0.0.0 bd-vulkancasino.com
 0.0.0.0 bdiz5pw.life
 0.0.0.0 bdy0az0.life
 0.0.0.0 be-2-fun.top
@@ -9099,6 +9102,7 @@
 0.0.0.0 betking.com
 0.0.0.0 betking.com.ua
 0.0.0.0 betking.cyou
+0.0.0.0 betking.poker
 0.0.0.0 betking88-gacor.com
 0.0.0.0 betking88-pro-max.com
 0.0.0.0 betking888.site
@@ -10990,7 +10994,6 @@
 0.0.0.0 cosmolot.volyn.ua
 0.0.0.0 cosmolot24-casino.xyz
 0.0.0.0 cosmolot24.com.ua
-0.0.0.0 cosmolotcasino.buzz
 0.0.0.0 cosmolotcasino.org
 0.0.0.0 cosmolotcasino.pl
 0.0.0.0 cosmolotcasino.top
@@ -12398,7 +12401,6 @@
 0.0.0.0 fav365bet1.in.ua
 0.0.0.0 fav365bet2.com.ua
 0.0.0.0 fav365casino.com
-0.0.0.0 fav365casino.digital
 0.0.0.0 fav365casino.net
 0.0.0.0 fav365kasino.com
 0.0.0.0 fav365kasino.net
@@ -25179,7 +25181,6 @@
 0.0.0.0 parimatchcasino-kz.website
 0.0.0.0 parimatchcasino-ng.com
 0.0.0.0 parimatchcasino-tr.click
-0.0.0.0 parimatchcasino.buzz
 0.0.0.0 parimatchcasinogame-au.com
 0.0.0.0 parimatchcasinohubuk.com
 0.0.0.0 parimatchcasinos.com
@@ -30216,6 +30217,7 @@
 0.0.0.0 vulkancasino27.lol
 0.0.0.0 vulkancasino270.com
 0.0.0.0 vulkancasino287.com
+0.0.0.0 vulkancasino29.fun
 0.0.0.0 vulkancasino3.xyz
 0.0.0.0 vulkancasino310.com
 0.0.0.0 vulkancasino315.com
@@ -30281,6 +30283,7 @@
 0.0.0.0 vulkancasinosite-official.xyz
 0.0.0.0 vulkancasinosl.top
 0.0.0.0 vulkancasinosverige.top
+0.0.0.0 vulkancasinotop.pro
 0.0.0.0 vulkancasinowin.com
 0.0.0.0 vulkancasinoy2.xyz
 0.0.0.0 vulkancasinoy6.xyz
@@ -38210,6 +38213,7 @@
 0.0.0.0 www.7do8rm5.life
 0.0.0.0 www.7dono7l.life
 0.0.0.0 www.7f7m4xy.life
+0.0.0.0 www.7ggg-betbr.com
 0.0.0.0 www.7hc4sa9.life
 0.0.0.0 www.7hnmjs7.life
 0.0.0.0 www.7ib2gxf.life
@@ -38268,6 +38272,7 @@
 0.0.0.0 www.888sport.com
 0.0.0.0 www.888starz.bet
 0.0.0.0 www.888starz.com
+0.0.0.0 www.88vbet-1.vip
 0.0.0.0 www.88vbet-app.com
 0.0.0.0 www.88vbet-bangla.com
 0.0.0.0 www.88vbet-chinh-thuc.com
@@ -39422,6 +39427,7 @@
 0.0.0.0 www.bcvn2.com
 0.0.0.0 www.bd-parimatch-casino.com
 0.0.0.0 www.bd-slotscity.com
+0.0.0.0 www.bd-vulkancasino.com
 0.0.0.0 www.bdiz5pw.life
 0.0.0.0 www.bdy0az0.life
 0.0.0.0 www.be-2-fun.top
@@ -39769,6 +39775,7 @@
 0.0.0.0 www.betking.com
 0.0.0.0 www.betking.com.ua
 0.0.0.0 www.betking.cyou
+0.0.0.0 www.betking.poker
 0.0.0.0 www.betking88-gacor.com
 0.0.0.0 www.betking88-pro-max.com
 0.0.0.0 www.betking888.site
@@ -41699,7 +41706,6 @@
 0.0.0.0 www.cosmolot.volyn.ua
 0.0.0.0 www.cosmolot24-casino.xyz
 0.0.0.0 www.cosmolot24.com.ua
-0.0.0.0 www.cosmolotcasino.buzz
 0.0.0.0 www.cosmolotcasino.org
 0.0.0.0 www.cosmolotcasino.pl
 0.0.0.0 www.cosmolotcasino.top
@@ -43122,7 +43128,6 @@
 0.0.0.0 www.fav365bet1.in.ua
 0.0.0.0 www.fav365bet2.com.ua
 0.0.0.0 www.fav365casino.com
-0.0.0.0 www.fav365casino.digital
 0.0.0.0 www.fav365casino.net
 0.0.0.0 www.fav365kasino.com
 0.0.0.0 www.fav365kasino.net
@@ -55959,7 +55964,6 @@
 0.0.0.0 www.parimatchcasino-kz.website
 0.0.0.0 www.parimatchcasino-ng.com
 0.0.0.0 www.parimatchcasino-tr.click
-0.0.0.0 www.parimatchcasino.buzz
 0.0.0.0 www.parimatchcasinogame-au.com
 0.0.0.0 www.parimatchcasinohubuk.com
 0.0.0.0 www.parimatchcasinos.com
@@ -61077,6 +61081,7 @@
 0.0.0.0 www.vulkancasino27.lol
 0.0.0.0 www.vulkancasino270.com
 0.0.0.0 www.vulkancasino287.com
+0.0.0.0 www.vulkancasino29.fun
 0.0.0.0 www.vulkancasino3.xyz
 0.0.0.0 www.vulkancasino310.com
 0.0.0.0 www.vulkancasino315.com
@@ -61142,6 +61147,7 @@
 0.0.0.0 www.vulkancasinosite-official.xyz
 0.0.0.0 www.vulkancasinosl.top
 0.0.0.0 www.vulkancasinosverige.top
+0.0.0.0 www.vulkancasinotop.pro
 0.0.0.0 www.vulkancasinowin.com
 0.0.0.0 www.vulkancasinoy2.xyz
 0.0.0.0 www.vulkancasinoy6.xyz
