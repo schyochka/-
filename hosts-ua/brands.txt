@@ -26,15 +26,12 @@
 24vulkan-casinos.com
 26casinobeton.com
 27casinobeton.com
-29casinobeton.com
-2casinobeton.com
 2championcasino.com
 301casinobeton.com
 302casinobeton.com
 304casinobeton.com
 305casinobeton.com
 306casinobeton.com
-307casinobeton.com
 308casinobeton.com
 309casinobeton.com
 30casinobeton.com
@@ -48,7 +45,6 @@
 318casinobeton.com
 319casinobeton.com
 321casinobeton.com
-322casinobeton.com
 324casinobeton.com
 325casinobeton.com
 326casinobeton.com
@@ -86,7 +82,6 @@
 362casinobeton.com
 363casinobeton.com
 364casinobeton.com
-365casinobeton.com
 365gg-bet.com
 365ggbets.com
 366casinobeton.com
@@ -97,15 +92,10 @@
 371casinobeton.com
 372casinobeton.com
 373casinobeton.com
-374casinobeton.com
 375casinobeton.com
 376casinobeton.com
 377casinobeton.com
-378casinobeton.com
-379casinobeton.com
 380casinobeton.com
-381casinobeton.com
-382casinobeton.com
 383casinobeton.com
 384casinobeton.com
 385casinobeton.com
@@ -127,21 +117,16 @@
 3casinobeton.com
 400casinobeton.com
 401casinobeton.com
-402casinobeton.com
 403casinobeton.com
 404casinobeton.com
-405casinobeton.com
 406casinobeton.com
 407casinobeton.com
 408casinobeton.com
 409casinobeton.com
-410casinobeton.com
 411casinobeton.com
-412casinobeton.com
 413casinobeton.com
 414casinobeton.com
 415casinobeton.com
-416casinobeton.com
 417casinobeton.com
 418casinobeton.com
 419casinobeton.com
@@ -203,7 +188,6 @@
 483casinobeton.com
 485casinobeton.com
 486casinobeton.com
-487casinobeton.com
 488casinobeton.com
 489casinobeton.com
 490casinobeton.com
@@ -224,6 +208,7 @@
 5casinobeton.com
 688vbet-com.com
 688vbet-win.com
+6casinovulkan.xyz
 777casinovulkan.uno
 777casinovulkan.xyz
 777slotscity.com
@@ -262,10 +247,10 @@ allwinua-slots.com
 allwinua-ua.com
 allwinua-vip.com
 allwinua24-casino.com
-allwinuaslots.com
-allwinuaslotsua.com
 asiabetking.one
 avbet-consulting.com
+bd-betking-app.com
+bd-cosmobet.com
 bd-parimatch-casino.com
 bd-slotscity.com
 bd-vulkancasino.com
@@ -282,6 +267,7 @@ betking-app.fun
 betking-app.site
 betking-app.website
 betking-bangla.com
+betking-bonus.com
 betking-casino-it.com
 betking-es.com
 betking-gb.com
@@ -293,6 +279,7 @@ betking-login-ng.best
 betking-login-ng.click
 betking-login-ng.fun
 betking-login-nigeria.com
+betking-login.com
 betking-moblile-ng.best
 betking-moblile-ng.click
 betking-moblile-ng.fun
@@ -490,6 +477,7 @@ casinovulkan-play.com
 casinovulkan-reg.store
 casinovulkan-vegas-se.live
 casinovulkan1.co
+casinovulkan1.xyz
 casinovulkan217.com
 casinovulkan24-game.com
 casinovulkan24-game.info
@@ -515,6 +503,8 @@ casinovulkanbet.net
 casinovulkanbet.org
 casinovulkanbet.pl
 casinovulkanclub1.xyz
+casinovulkanclub3.xyz
+casinovulkanclub4.xyz
 casinovulkangrand.msk.su
 casinovulkanhill.com
 casinovulkanonline.info
@@ -639,7 +629,6 @@ cosmobetcasino-1.com
 cosmobetcasino-fr.org
 cosmobetcasino-france.com
 cosmobetcasino.bet
-cosmobetcasino.ing
 cosmobetcasino.net
 cosmobetcasino.uk
 cosmobetpartners.com
@@ -750,7 +739,6 @@ gamblegorillacasino-fi.com
 gamblegorillacasino-nl.com
 gamblegorillacasino.bet
 getggbet.com
-getggbetcasino.com
 gg-bet-arg.com
 gg-bet-casino.click
 gg-bet-casino.com
@@ -843,6 +831,7 @@ ggbet-casino.one
 ggbet-casino.org
 ggbet-casino.pro
 ggbet-casino.site
+ggbet-casino.top
 ggbet-casino.website
 ggbet-casino.win
 ggbet-casino1.com
@@ -1192,7 +1181,6 @@ kavbet-sitegiris.forum
 kavbet-sitegiris.icu
 kavbet-siteler.icu
 kavbet-sitesi.forum
-kavbet-sitesi.icu
 kavbet-sportsbook.com
 kavbet-tek-giris.cfd
 kavbet-tekadresorijinal.icu
@@ -1475,6 +1463,7 @@ vbet-br.org
 vbet-brasil-br.com
 vbet-brasil-brasil.com
 vbet-brasil.org
+vbet-brasil.pro
 vbet-brazil.com
 vbet-brazil.net
 vbet-brazilia.com
@@ -1617,6 +1606,7 @@ vulkancasino-official.org
 vulkancasino-official.top
 vulkancasino-online.net
 vulkancasino-online.xyz
+vulkancasino-pl.org
 vulkancasino-reg.ru
 vulkancasino-reg.win
 vulkancasino-ro.top
@@ -1635,9 +1625,7 @@ vulkancasino.me
 vulkancasino.net.pl
 vulkancasino.promo
 vulkancasino.quest
-vulkancasino.site
 vulkancasino.ua
-vulkancasino.website
 vulkancasino.wiki
 vulkancasino.world
 vulkancasino.xyz

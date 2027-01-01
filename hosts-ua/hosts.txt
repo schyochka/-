@@ -1,6 +1,6 @@
 # Azartni sajty: hosts
-# Onovleno: 2026-12-31
-# Domeniv: 62771
+# Onovleno: 2027-01-01
+# Domeniv: 62747
 
 0.0.0.0 00003421.com
 0.0.0.0 007.casino
@@ -7079,11 +7079,9 @@
 0.0.0.0 29-joker-casino.com
 0.0.0.0 29-leebet-nightingale.com
 0.0.0.0 29bitstarz.com
-0.0.0.0 29casinobeton.com
 0.0.0.0 2abdddr.life
 0.0.0.0 2apex-topwins.com
 0.0.0.0 2bitstarz.com
-0.0.0.0 2casinobeton.com
 0.0.0.0 2championcasino.com
 0.0.0.0 2cw7mqa.life
 0.0.0.0 2e0wsjs.life
@@ -7124,7 +7122,6 @@
 0.0.0.0 304casinobeton.com
 0.0.0.0 305casinobeton.com
 0.0.0.0 306casinobeton.com
-0.0.0.0 307casinobeton.com
 0.0.0.0 308casinobeton.com
 0.0.0.0 309casinobeton.com
 0.0.0.0 30bitstarz.com
@@ -7145,7 +7142,6 @@
 0.0.0.0 32-joker-casino.com
 0.0.0.0 32.https
 0.0.0.0 321casinobeton.com
-0.0.0.0 322casinobeton.com
 0.0.0.0 324casinobeton.com
 0.0.0.0 325casinobeton.com
 0.0.0.0 326casinobeton.com
@@ -7194,7 +7190,6 @@
 0.0.0.0 362casinobeton.com
 0.0.0.0 363casinobeton.com
 0.0.0.0 364casinobeton.com
-0.0.0.0 365casinobeton.com
 0.0.0.0 365eurocasino.com.ua
 0.0.0.0 365gg-bet.com
 0.0.0.0 365ggbets.com
@@ -7208,16 +7203,11 @@
 0.0.0.0 371casinobeton.com
 0.0.0.0 372casinobeton.com
 0.0.0.0 373casinobeton.com
-0.0.0.0 374casinobeton.com
 0.0.0.0 375casinobeton.com
 0.0.0.0 376casinobeton.com
 0.0.0.0 377casinobeton.com
-0.0.0.0 378casinobeton.com
-0.0.0.0 379casinobeton.com
 0.0.0.0 37bitstarz.com
 0.0.0.0 380casinobeton.com
-0.0.0.0 381casinobeton.com
-0.0.0.0 382casinobeton.com
 0.0.0.0 383casinobeton.com
 0.0.0.0 384casinobeton.com
 0.0.0.0 385casinobeton.com
@@ -7269,10 +7259,8 @@
 0.0.0.0 4-2parik-24.com.ua
 0.0.0.0 400casinobeton.com
 0.0.0.0 401casinobeton.com
-0.0.0.0 402casinobeton.com
 0.0.0.0 403casinobeton.com
 0.0.0.0 404casinobeton.com
-0.0.0.0 405casinobeton.com
 0.0.0.0 406casinobeton.com
 0.0.0.0 407casinobeton.com
 0.0.0.0 408casinobeton.com
@@ -7281,13 +7269,10 @@
 0.0.0.0 40evva-comp4ssion.com
 0.0.0.0 40ewa-lavender-poorple.com
 0.0.0.0 41-joker-casino.com
-0.0.0.0 410casinobeton.com
 0.0.0.0 411casinobeton.com
-0.0.0.0 412casinobeton.com
 0.0.0.0 413casinobeton.com
 0.0.0.0 414casinobeton.com
 0.0.0.0 415casinobeton.com
-0.0.0.0 416casinobeton.com
 0.0.0.0 417casinobeton.com
 0.0.0.0 418casinobeton.com
 0.0.0.0 419casinobeton.com
@@ -7364,7 +7349,6 @@
 0.0.0.0 483casinobeton.com
 0.0.0.0 485casinobeton.com
 0.0.0.0 486casinobeton.com
-0.0.0.0 487casinobeton.com
 0.0.0.0 488casinobeton.com
 0.0.0.0 489casinobeton.com
 0.0.0.0 48cxyqk.life
@@ -7504,6 +7488,7 @@
 0.0.0.0 6bitstarz.com
 0.0.0.0 6bitz.net
 0.0.0.0 6bitz.vip
+0.0.0.0 6casinovulkan.xyz
 0.0.0.0 6dbbka7.life
 0.0.0.0 6dgyyfq.life
 0.0.0.0 6gd26c0.life
@@ -8015,9 +8000,7 @@
 0.0.0.0 allwinuakazino.com.ua
 0.0.0.0 allwinuaplay.com
 0.0.0.0 allwinuaplay.com.ua
-0.0.0.0 allwinuaslots.com
 0.0.0.0 allwinuaslots.com.ua
-0.0.0.0 allwinuaslotsua.com
 0.0.0.0 allwinuawin.com.ua
 0.0.0.0 allwinuawinua.com.ua
 0.0.0.0 allwinukraine.co.ua
@@ -8761,6 +8744,8 @@
 0.0.0.0 bcvip.co
 0.0.0.0 bcvn1.com
 0.0.0.0 bcvn2.com
+0.0.0.0 bd-betking-app.com
+0.0.0.0 bd-cosmobet.com
 0.0.0.0 bd-parimatch-casino.com
 0.0.0.0 bd-slotscity.com
 0.0.0.0 bd-vulkancasino.com
@@ -9060,6 +9045,7 @@
 0.0.0.0 betking-app.site
 0.0.0.0 betking-app.website
 0.0.0.0 betking-bangla.com
+0.0.0.0 betking-bonus.com
 0.0.0.0 betking-casino-it.com
 0.0.0.0 betking-casino.com.ua
 0.0.0.0 betking-es.com
@@ -9072,6 +9058,7 @@
 0.0.0.0 betking-login-ng.click
 0.0.0.0 betking-login-ng.fun
 0.0.0.0 betking-login-nigeria.com
+0.0.0.0 betking-login.com
 0.0.0.0 betking-moblile-ng.best
 0.0.0.0 betking-moblile-ng.click
 0.0.0.0 betking-moblile-ng.fun
@@ -10614,6 +10601,7 @@
 0.0.0.0 casinovulkan-reg.store
 0.0.0.0 casinovulkan-vegas-se.live
 0.0.0.0 casinovulkan1.co
+0.0.0.0 casinovulkan1.xyz
 0.0.0.0 casinovulkan217.com
 0.0.0.0 casinovulkan24-game.com
 0.0.0.0 casinovulkan24-game.info
@@ -10639,6 +10627,8 @@
 0.0.0.0 casinovulkanbet.org
 0.0.0.0 casinovulkanbet.pl
 0.0.0.0 casinovulkanclub1.xyz
+0.0.0.0 casinovulkanclub3.xyz
+0.0.0.0 casinovulkanclub4.xyz
 0.0.0.0 casinovulkangrand.msk.su
 0.0.0.0 casinovulkanhill.com
 0.0.0.0 casinovulkanonline.info
@@ -10939,7 +10929,6 @@
 0.0.0.0 cosmobetcasino-fr.org
 0.0.0.0 cosmobetcasino-france.com
 0.0.0.0 cosmobetcasino.bet
-0.0.0.0 cosmobetcasino.ing
 0.0.0.0 cosmobetcasino.net
 0.0.0.0 cosmobetcasino.uk
 0.0.0.0 cosmobetpartners.com
@@ -13634,7 +13623,6 @@
 0.0.0.0 get-x-zercalo-yh6le.life
 0.0.0.0 get-x-zercalo-zn4a.life
 0.0.0.0 getggbet.com
-0.0.0.0 getggbetcasino.com
 0.0.0.0 gethmoney.xyz
 0.0.0.0 gethypefast.com
 0.0.0.0 getunlim.com
@@ -14737,6 +14725,7 @@
 0.0.0.0 ggbet-casino.org
 0.0.0.0 ggbet-casino.pro
 0.0.0.0 ggbet-casino.site
+0.0.0.0 ggbet-casino.top
 0.0.0.0 ggbet-casino.website
 0.0.0.0 ggbet-casino.win
 0.0.0.0 ggbet-casino1.com
@@ -19277,7 +19266,6 @@
 0.0.0.0 kavbet-sitegiris.icu
 0.0.0.0 kavbet-siteler.icu
 0.0.0.0 kavbet-sitesi.forum
-0.0.0.0 kavbet-sitesi.icu
 0.0.0.0 kavbet-sportsbook.com
 0.0.0.0 kavbet-tek-giris.cfd
 0.0.0.0 kavbet-tekadresorijinal.icu
@@ -29504,6 +29492,7 @@
 0.0.0.0 vbet-brasil-br.com
 0.0.0.0 vbet-brasil-brasil.com
 0.0.0.0 vbet-brasil.org
+0.0.0.0 vbet-brasil.pro
 0.0.0.0 vbet-brazil.com
 0.0.0.0 vbet-brazil.net
 0.0.0.0 vbet-brazilia.com
@@ -30168,6 +30157,7 @@
 0.0.0.0 vulkancasino-official.top
 0.0.0.0 vulkancasino-online.net
 0.0.0.0 vulkancasino-online.xyz
+0.0.0.0 vulkancasino-pl.org
 0.0.0.0 vulkancasino-reg.ru
 0.0.0.0 vulkancasino-reg.win
 0.0.0.0 vulkancasino-ro.top
@@ -30186,10 +30176,8 @@
 0.0.0.0 vulkancasino.net.pl
 0.0.0.0 vulkancasino.promo
 0.0.0.0 vulkancasino.quest
-0.0.0.0 vulkancasino.site
 0.0.0.0 vulkancasino.top
 0.0.0.0 vulkancasino.ua
-0.0.0.0 vulkancasino.website
 0.0.0.0 vulkancasino.wiki
 0.0.0.0 vulkancasino.world
 0.0.0.0 vulkancasino.xyz
@@ -37713,11 +37701,9 @@
 0.0.0.0 www.29-joker-casino.com
 0.0.0.0 www.29-leebet-nightingale.com
 0.0.0.0 www.29bitstarz.com
-0.0.0.0 www.29casinobeton.com
 0.0.0.0 www.2abdddr.life
 0.0.0.0 www.2apex-topwins.com
 0.0.0.0 www.2bitstarz.com
-0.0.0.0 www.2casinobeton.com
 0.0.0.0 www.2championcasino.com
 0.0.0.0 www.2cw7mqa.life
 0.0.0.0 www.2e0wsjs.life
@@ -37758,7 +37744,6 @@
 0.0.0.0 www.304casinobeton.com
 0.0.0.0 www.305casinobeton.com
 0.0.0.0 www.306casinobeton.com
-0.0.0.0 www.307casinobeton.com
 0.0.0.0 www.308casinobeton.com
 0.0.0.0 www.309casinobeton.com
 0.0.0.0 www.30bet.com
@@ -37781,7 +37766,6 @@
 0.0.0.0 www.32.https
 0.0.0.0 www.321casinobeton.com
 0.0.0.0 www.321cryptocasino.com
-0.0.0.0 www.322casinobeton.com
 0.0.0.0 www.324casinobeton.com
 0.0.0.0 www.325casinobeton.com
 0.0.0.0 www.326casinobeton.com
@@ -37831,7 +37815,6 @@
 0.0.0.0 www.362casinobeton.com
 0.0.0.0 www.363casinobeton.com
 0.0.0.0 www.364casinobeton.com
-0.0.0.0 www.365casinobeton.com
 0.0.0.0 www.365eurocasino.com.ua
 0.0.0.0 www.365gg-bet.com
 0.0.0.0 www.365ggbets.com
@@ -37845,16 +37828,11 @@
 0.0.0.0 www.371casinobeton.com
 0.0.0.0 www.372casinobeton.com
 0.0.0.0 www.373casinobeton.com
-0.0.0.0 www.374casinobeton.com
 0.0.0.0 www.375casinobeton.com
 0.0.0.0 www.376casinobeton.com
 0.0.0.0 www.377casinobeton.com
-0.0.0.0 www.378casinobeton.com
-0.0.0.0 www.379casinobeton.com
 0.0.0.0 www.37bitstarz.com
 0.0.0.0 www.380casinobeton.com
-0.0.0.0 www.381casinobeton.com
-0.0.0.0 www.382casinobeton.com
 0.0.0.0 www.383casinobeton.com
 0.0.0.0 www.384casinobeton.com
 0.0.0.0 www.385casinobeton.com
@@ -37906,10 +37884,8 @@
 0.0.0.0 www.4-2parik-24.com.ua
 0.0.0.0 www.400casinobeton.com
 0.0.0.0 www.401casinobeton.com
-0.0.0.0 www.402casinobeton.com
 0.0.0.0 www.403casinobeton.com
 0.0.0.0 www.404casinobeton.com
-0.0.0.0 www.405casinobeton.com
 0.0.0.0 www.406casinobeton.com
 0.0.0.0 www.407casinobeton.com
 0.0.0.0 www.408casinobeton.com
@@ -37918,13 +37894,10 @@
 0.0.0.0 www.40evva-comp4ssion.com
 0.0.0.0 www.40ewa-lavender-poorple.com
 0.0.0.0 www.41-joker-casino.com
-0.0.0.0 www.410casinobeton.com
 0.0.0.0 www.411casinobeton.com
-0.0.0.0 www.412casinobeton.com
 0.0.0.0 www.413casinobeton.com
 0.0.0.0 www.414casinobeton.com
 0.0.0.0 www.415casinobeton.com
-0.0.0.0 www.416casinobeton.com
 0.0.0.0 www.417casinobeton.com
 0.0.0.0 www.418casinobeton.com
 0.0.0.0 www.419casinobeton.com
@@ -38001,7 +37974,6 @@
 0.0.0.0 www.483casinobeton.com
 0.0.0.0 www.485casinobeton.com
 0.0.0.0 www.486casinobeton.com
-0.0.0.0 www.487casinobeton.com
 0.0.0.0 www.488casinobeton.com
 0.0.0.0 www.489casinobeton.com
 0.0.0.0 www.48cxyqk.life
@@ -38144,6 +38116,7 @@
 0.0.0.0 www.6bitstarz.com
 0.0.0.0 www.6bitz.net
 0.0.0.0 www.6bitz.vip
+0.0.0.0 www.6casinovulkan.xyz
 0.0.0.0 www.6dbbka7.life
 0.0.0.0 www.6dgyyfq.life
 0.0.0.0 www.6gd26c0.life
@@ -38665,9 +38638,7 @@
 0.0.0.0 www.allwinuakazino.com.ua
 0.0.0.0 www.allwinuaplay.com
 0.0.0.0 www.allwinuaplay.com.ua
-0.0.0.0 www.allwinuaslots.com
 0.0.0.0 www.allwinuaslots.com.ua
-0.0.0.0 www.allwinuaslotsua.com
 0.0.0.0 www.allwinuawin.com.ua
 0.0.0.0 www.allwinuawinua.com.ua
 0.0.0.0 www.allwinukraine.co.ua
@@ -39425,6 +39396,8 @@
 0.0.0.0 www.bcvip.co
 0.0.0.0 www.bcvn1.com
 0.0.0.0 www.bcvn2.com
+0.0.0.0 www.bd-betking-app.com
+0.0.0.0 www.bd-cosmobet.com
 0.0.0.0 www.bd-parimatch-casino.com
 0.0.0.0 www.bd-slotscity.com
 0.0.0.0 www.bd-vulkancasino.com
@@ -39733,6 +39706,7 @@
 0.0.0.0 www.betking-app.site
 0.0.0.0 www.betking-app.website
 0.0.0.0 www.betking-bangla.com
+0.0.0.0 www.betking-bonus.com
 0.0.0.0 www.betking-casino-it.com
 0.0.0.0 www.betking-casino.com.ua
 0.0.0.0 www.betking-es.com
@@ -39745,6 +39719,7 @@
 0.0.0.0 www.betking-login-ng.click
 0.0.0.0 www.betking-login-ng.fun
 0.0.0.0 www.betking-login-nigeria.com
+0.0.0.0 www.betking-login.com
 0.0.0.0 www.betking-moblile-ng.best
 0.0.0.0 www.betking-moblile-ng.click
 0.0.0.0 www.betking-moblile-ng.fun
@@ -41316,6 +41291,7 @@
 0.0.0.0 www.casinovulkan-reg.store
 0.0.0.0 www.casinovulkan-vegas-se.live
 0.0.0.0 www.casinovulkan1.co
+0.0.0.0 www.casinovulkan1.xyz
 0.0.0.0 www.casinovulkan217.com
 0.0.0.0 www.casinovulkan24-game.com
 0.0.0.0 www.casinovulkan24-game.info
@@ -41341,6 +41317,8 @@
 0.0.0.0 www.casinovulkanbet.org
 0.0.0.0 www.casinovulkanbet.pl
 0.0.0.0 www.casinovulkanclub1.xyz
+0.0.0.0 www.casinovulkanclub3.xyz
+0.0.0.0 www.casinovulkanclub4.xyz
 0.0.0.0 www.casinovulkangrand.msk.su
 0.0.0.0 www.casinovulkanhill.com
 0.0.0.0 www.casinovulkanonline.info
@@ -41651,7 +41629,6 @@
 0.0.0.0 www.cosmobetcasino-fr.org
 0.0.0.0 www.cosmobetcasino-france.com
 0.0.0.0 www.cosmobetcasino.bet
-0.0.0.0 www.cosmobetcasino.ing
 0.0.0.0 www.cosmobetcasino.net
 0.0.0.0 www.cosmobetcasino.uk
 0.0.0.0 www.cosmobetpartners.com
@@ -44366,7 +44343,6 @@
 0.0.0.0 www.get-x-zercalo-yh6le.life
 0.0.0.0 www.get-x-zercalo-zn4a.life
 0.0.0.0 www.getggbet.com
-0.0.0.0 www.getggbetcasino.com
 0.0.0.0 www.gethmoney.xyz
 0.0.0.0 www.gethypefast.com
 0.0.0.0 www.getunlim.com
@@ -45469,6 +45445,7 @@
 0.0.0.0 www.ggbet-casino.org
 0.0.0.0 www.ggbet-casino.pro
 0.0.0.0 www.ggbet-casino.site
+0.0.0.0 www.ggbet-casino.top
 0.0.0.0 www.ggbet-casino.website
 0.0.0.0 www.ggbet-casino.win
 0.0.0.0 www.ggbet-casino1.com
@@ -50029,7 +50006,6 @@
 0.0.0.0 www.kavbet-sitegiris.icu
 0.0.0.0 www.kavbet-siteler.icu
 0.0.0.0 www.kavbet-sitesi.forum
-0.0.0.0 www.kavbet-sitesi.icu
 0.0.0.0 www.kavbet-sportsbook.com
 0.0.0.0 www.kavbet-tek-giris.cfd
 0.0.0.0 www.kavbet-tekadresorijinal.icu
@@ -60362,6 +60338,7 @@
 0.0.0.0 www.vbet-brasil-br.com
 0.0.0.0 www.vbet-brasil-brasil.com
 0.0.0.0 www.vbet-brasil.org
+0.0.0.0 www.vbet-brasil.pro
 0.0.0.0 www.vbet-brazil.com
 0.0.0.0 www.vbet-brazil.net
 0.0.0.0 www.vbet-brazilia.com
@@ -61032,6 +61009,7 @@
 0.0.0.0 www.vulkancasino-official.top
 0.0.0.0 www.vulkancasino-online.net
 0.0.0.0 www.vulkancasino-online.xyz
+0.0.0.0 www.vulkancasino-pl.org
 0.0.0.0 www.vulkancasino-reg.ru
 0.0.0.0 www.vulkancasino-reg.win
 0.0.0.0 www.vulkancasino-ro.top
@@ -61050,10 +61028,8 @@
 0.0.0.0 www.vulkancasino.net.pl
 0.0.0.0 www.vulkancasino.promo
 0.0.0.0 www.vulkancasino.quest
-0.0.0.0 www.vulkancasino.site
 0.0.0.0 www.vulkancasino.top
 0.0.0.0 www.vulkancasino.ua
-0.0.0.0 www.vulkancasino.website
 0.0.0.0 www.vulkancasino.wiki
 0.0.0.0 www.vulkancasino.world
 0.0.0.0 www.vulkancasino.xyz
