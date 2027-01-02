@@ -1,6 +1,6 @@
 # Azartni sajty: hosts
-# Onovleno: 2027-01-01
-# Domeniv: 62747
+# Onovleno: 2027-01-02
+# Domeniv: 62755
 
 0.0.0.0 00003421.com
 0.0.0.0 007.casino
@@ -7424,7 +7424,10 @@
 0.0.0.0 528casinobeton.com
 0.0.0.0 52slotoro10.bet
 0.0.0.0 52welle67.casino
+0.0.0.0 532casinobeton.com
 0.0.0.0 532slotoro.bet
+0.0.0.0 535casinobeton.com
+0.0.0.0 539casinobeton.com
 0.0.0.0 53cbnyu.life
 0.0.0.0 54-joker-casino.com
 0.0.0.0 548slotoro.bet
@@ -7480,6 +7483,7 @@
 0.0.0.0 67imhto.life
 0.0.0.0 6801ys8.life
 0.0.0.0 687ipmr.life
+0.0.0.0 688vbet-app.com
 0.0.0.0 688vbet-com.com
 0.0.0.0 688vbet-win.com
 0.0.0.0 68qvrce.life
@@ -7615,6 +7619,7 @@
 0.0.0.0 888starz.bet
 0.0.0.0 888starz.com
 0.0.0.0 88vbet-1.vip
+0.0.0.0 88vbet-2.top
 0.0.0.0 88vbet-app.com
 0.0.0.0 88vbet-bangla.com
 0.0.0.0 88vbet-chinh-thuc.com
@@ -16609,8 +16614,6 @@
 0.0.0.0 hredirect.com
 0.0.0.0 hrsvfcmb.com
 0.0.0.0 hs5ivw8.life
-0.0.0.0 http500casinobeton.com
-0.0.0.0 http8casinobeton.com
 0.0.0.0 hu-ggbetcasino.org
 0.0.0.0 hu-ggbetcasinos.org
 0.0.0.0 hu4yea7.life
@@ -29489,6 +29492,7 @@
 0.0.0.0 vbet-br.bet
 0.0.0.0 vbet-br.net
 0.0.0.0 vbet-br.org
+0.0.0.0 vbet-br.page
 0.0.0.0 vbet-brasil-br.com
 0.0.0.0 vbet-brasil-brasil.com
 0.0.0.0 vbet-brasil.org
@@ -29522,10 +29526,10 @@
 0.0.0.0 vbet-football.com
 0.0.0.0 vbet-fr.app
 0.0.0.0 vbet-fr.site
-0.0.0.0 vbet-guncelsayfa.com
 0.0.0.0 vbet-jogo.com
 0.0.0.0 vbet-jogos-br.com
 0.0.0.0 vbet-khelo.com
+0.0.0.0 vbet-mirror3.com
 0.0.0.0 vbet-orjinalegir.com
 0.0.0.0 vbet-orjinalgirisler.com
 0.0.0.0 vbet-partners.com
@@ -38050,7 +38054,10 @@
 0.0.0.0 www.528casinobeton.com
 0.0.0.0 www.52slotoro10.bet
 0.0.0.0 www.52welle67.casino
+0.0.0.0 www.532casinobeton.com
 0.0.0.0 www.532slotoro.bet
+0.0.0.0 www.535casinobeton.com
+0.0.0.0 www.539casinobeton.com
 0.0.0.0 www.53cbnyu.life
 0.0.0.0 www.54-joker-casino.com
 0.0.0.0 www.548slotoro.bet
@@ -38108,6 +38115,7 @@
 0.0.0.0 www.67imhto.life
 0.0.0.0 www.6801ys8.life
 0.0.0.0 www.687ipmr.life
+0.0.0.0 www.688vbet-app.com
 0.0.0.0 www.688vbet-com.com
 0.0.0.0 www.688vbet-win.com
 0.0.0.0 www.68qvrce.life
@@ -38246,6 +38254,7 @@
 0.0.0.0 www.888starz.bet
 0.0.0.0 www.888starz.com
 0.0.0.0 www.88vbet-1.vip
+0.0.0.0 www.88vbet-2.top
 0.0.0.0 www.88vbet-app.com
 0.0.0.0 www.88vbet-bangla.com
 0.0.0.0 www.88vbet-chinh-thuc.com
@@ -47345,8 +47354,6 @@
 0.0.0.0 www.hredirect.com
 0.0.0.0 www.hrsvfcmb.com
 0.0.0.0 www.hs5ivw8.life
-0.0.0.0 www.http500casinobeton.com
-0.0.0.0 www.http8casinobeton.com
 0.0.0.0 www.hu-ggbetcasino.org
 0.0.0.0 www.hu-ggbetcasinos.org
 0.0.0.0 www.hu4yea7.life
@@ -60335,6 +60342,7 @@
 0.0.0.0 www.vbet-br.bet
 0.0.0.0 www.vbet-br.net
 0.0.0.0 www.vbet-br.org
+0.0.0.0 www.vbet-br.page
 0.0.0.0 www.vbet-brasil-br.com
 0.0.0.0 www.vbet-brasil-brasil.com
 0.0.0.0 www.vbet-brasil.org
@@ -60368,10 +60376,10 @@
 0.0.0.0 www.vbet-football.com
 0.0.0.0 www.vbet-fr.app
 0.0.0.0 www.vbet-fr.site
-0.0.0.0 www.vbet-guncelsayfa.com
 0.0.0.0 www.vbet-jogo.com
 0.0.0.0 www.vbet-jogos-br.com
 0.0.0.0 www.vbet-khelo.com
+0.0.0.0 www.vbet-mirror3.com
 0.0.0.0 www.vbet-orjinalegir.com
 0.0.0.0 www.vbet-orjinalgirisler.com
 0.0.0.0 www.vbet-partners.com
